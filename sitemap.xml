@@ -4,4 +4,5 @@
   <url><loc>https://ez-stop-liquor-market.vercel.app/beer-wine-spirits.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ez-stop-liquor-market.vercel.app/lotto.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ez-stop-liquor-market.vercel.app/special-orders.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ez-stop-liquor-market.vercel.app/deals.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
