@@ -1,0 +1,61 @@
+:root{--ink:#14100b;--coal:#1d1710;--gold:#c9a227;--gold2:#e6c65c;--cream:#f7f1e3;--mut:#cbbfa5;--card:#241c12;--line:#3a2f1d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--ink);color:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;font-weight:600}
+a{color:var(--gold2)}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(20,16,11,.96);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;padding:10px 20px;max-width:1080px;margin:0 auto;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream);font-family:Georgia,serif;font-size:1.15rem}
+.brand img{width:42px;height:42px;border-radius:50%}
+.nav nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.nav nav a{color:var(--mut);text-decoration:none;font-size:.95rem}
+.nav nav a:hover,.nav nav a[aria-current]{color:var(--gold2)}
+.hero{position:relative;padding:84px 0 72px;background:linear-gradient(rgba(20,16,11,.55),rgba(20,16,11,.88)),url(storefront-dusk.jpg) center/cover}
+.hero .kicker{color:var(--gold2);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;font-weight:700}
+.hero h1{font-size:clamp(2rem,5.4vw,3.4rem);margin:12px 0}
+.hero p{max-width:640px;color:#efe6d2;font-size:1.08rem}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#241a05}
+.btn.ghost{border:1px solid var(--gold);color:var(--gold2)}
+.rating{margin-top:20px;color:var(--mut)}.rating b{color:var(--gold2)}
+.age{background:var(--gold);color:#241a05;text-align:center;font-weight:700;padding:8px 16px;font-size:.92rem}
+section{padding:56px 0}
+section.alt{background:var(--coal)}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin-bottom:14px}
+h2 .thin{color:var(--gold2)}
+.lede{color:var(--mut);max-width:720px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.card img{height:210px;width:100%;object-fit:cover}
+.card .pad{padding:18px}
+.card h3{margin-bottom:8px;font-size:1.15rem}
+.card p{color:var(--mut);font-size:.96rem}
+.card a.more{display:inline-block;margin-top:12px;font-weight:700;text-decoration:none}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.split img{border-radius:14px;border:1px solid var(--line)}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+ul.ticks{list-style:none;margin:16px 0}
+ul.ticks li{padding:6px 0 6px 28px;position:relative;color:#e9dfc9}
+ul.ticks li::before{content:"◆";color:var(--gold);position:absolute;left:2px;font-size:.8rem;top:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:700;font-family:Georgia,serif}
+.faq p{color:var(--mut);margin-top:10px}
+.crumbs{font-size:.9rem;color:var(--mut);padding:18px 0 0}
+.crumbs a{text-decoration:none}
+.pagehero{padding:44px 0 10px}
+.pagehero h1{font-size:clamp(1.9rem,4.6vw,2.9rem);margin:10px 0}
+.visit{background:linear-gradient(180deg,#2a2012,#1d1710);border:1px solid var(--line);border-radius:16px;padding:30px}
+.visit p{color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:36px 0 96px;color:var(--mut);font-size:.94rem}
+footer nav{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0}
+footer a{text-decoration:none}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;background:rgba(20,16,11,.97);border-top:1px solid var(--gold);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.stickybar .row{display:flex;gap:10px;max-width:560px;margin:0 auto}
+.stickybar a{flex:1;text-align:center;padding:13px;border-radius:999px;font-weight:800;text-decoration:none}
+.stickybar .call{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#241a05}
+.stickybar .dir{border:1px solid var(--gold);color:var(--gold2)}
+@media(max-width:760px){.stickybar{display:block}}
