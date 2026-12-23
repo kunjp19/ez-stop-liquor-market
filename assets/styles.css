@@ -13,7 +13,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(20,16,11,.96);border-bot
 .nav nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
 .nav nav a{color:var(--mut);text-decoration:none;font-size:.95rem}
 .nav nav a:hover,.nav nav a[aria-current]{color:var(--gold2)}
-.hero{position:relative;padding:84px 0 72px;background:linear-gradient(rgba(20,16,11,.55),rgba(20,16,11,.88)),url(storefront-dusk.jpg) center/cover}
+.hero{position:relative;padding:84px 0 72px;background:linear-gradient(rgba(20,16,11,.55),rgba(20,16,11,.88)),url(renovated-hero.jpg) center/cover}
 .hero .kicker{color:var(--gold2);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;font-weight:700}
 .hero h1{font-size:clamp(2rem,5.4vw,3.4rem);margin:12px 0}
 .hero p{max-width:640px;color:#efe6d2;font-size:1.08rem}
@@ -59,3 +59,6 @@ footer a{text-decoration:none}
 .stickybar .call{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#241a05}
 .stickybar .dir{border:1px solid var(--gold);color:var(--gold2)}
 @media(max-width:760px){.stickybar{display:block}}
+
+figure{margin:0}figcaption{font-size:.88rem;color:var(--muted,#666);margin-top:8px}.split figure img{width:100%}
+address{font-style:normal}
