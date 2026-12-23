@@ -13,6 +13,6 @@ Static site, deploy-ready for a free vercel.app subdomain.
 
 ## Facts baked in (owner-confirmed)
 - 2020 Eureka Rd, Wyandotte, MI 48192 · (734) 246-2322 · @ezstopliquorstore
-- Hours (confirmed Dec 11, 2026): Mon 9–11, Tue 9–10, Wed 9–11, Thu–Sat 9–midnight, Sun 9–11
+- Hours (confirmed Dec 11, 2026): Sun-Thu 9am-10pm, Fri-Sat 9am-11pm
 - Google 4.9★ / 40 reviews (update schema + hero if this changes)
 - Only price on site: minis $2.49 mix & match. No spirits deal language (MLCC).
